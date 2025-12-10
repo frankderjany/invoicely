@@ -1,0 +1,27 @@
+/* Reset some default spacing and margins */
+body, h1, h2, h3, h4, h5, h6, p, ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background-color: #343434; /* Light gray background */
+  color: #FFFFFF;              /* Dark text */
+  display: flex;
+  flex-direction: column;   /* Stack everything vertically */
+  justify-content: space-between;      /* Center content horizontally */
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* Ensure all sections are full width and stack correctly */
+section {
+  width: 100%;
+  max-width: 1200px; /* Center content within this width */
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,9 @@
+body {
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #343434; /* Background color */
+}
+
+section {
+  margin-bottom: 30px; /* Add margin to the bottom of sections */
+}
